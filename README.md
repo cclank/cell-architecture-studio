@@ -155,6 +155,16 @@ Current coverage includes:
 - Expand educational annotations for each organelle.
 - Add asset license metadata directly into the UI.
 
+## Star History
+
+<a href="https://www.star-history.com/?repos=cclank%2Fcell-architecture-studio&amp;type=date&amp;legend=top-left">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=cclank/cell-architecture-studio&amp;type=date&amp;theme=dark&amp;legend=top-left" />
+    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=cclank/cell-architecture-studio&amp;type=date&amp;legend=top-left" />
+    <img alt="Star History for cclank/cell-architecture-studio" src="https://api.star-history.com/chart?repos=cclank/cell-architecture-studio&amp;type=date&amp;legend=top-left" />
+  </picture>
+</a>
+
 ## License
 
 The application code is licensed under the MIT License. Included GLB models and image assets retain their documented provenance in `docs/ASSETS.md`.
